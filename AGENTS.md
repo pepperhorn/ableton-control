@@ -42,10 +42,10 @@ Everything else is a task, however small: a one-line fix, a refactor, a dependen
 
 | Role | providerInstanceId | model | options |
 |---|---|---|---|
-| implement (default) | codex | gpt-6.1-sol | {"reasoningEffort": "high"} |
+| implement (default) | codex | gpt-6.2-sol | {"reasoningEffort": "high"} |
 | implement (alt) | claudeAgent | claude-sonnet-5-5 | {"effort": "high"} |
 | review Codex-family work | claudeAgent | claude-opus-5-5 | {"effort": "high"} |
-| review Claude-family work | codex | gpt-6.1-sol | {"reasoningEffort": "high"} |
+| review Claude-family work | codex | gpt-6.2-sol | {"reasoningEffort": "high"} |
 
 If an instance isn't available, check `orchestrator_capabilities` and use the nearest equivalent. Never review work with the same model family that implemented it.
 
